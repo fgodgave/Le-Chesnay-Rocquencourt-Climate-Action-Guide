@@ -1,34 +1,731 @@
 [
   {
-    "id": "toronto-composting-01",
-    "city": "Toronto",
+    "id": "le-chesnay-rocquencourt-composting-1",
+    "city": "Le Chesnay-Rocquencourt",
     "category": "Composting",
-    "title": "Curbside Green Bin Pickup",
-    "summary": "Toronto collects organic waste curbside every week using the Green Bin program, available to all single-family homes and most multi-unit buildings.",
+    "title": "Get a free composter and kitchen caddy from Versailles Grand Parc",
+    "summary": "The agglomeration Versailles Grand Parc gives residents a composter and a bioseau (kitchen caddy) free of charge once you attend a short training session. Le Chesnay-Rocquencourt is one of the member communes, so you qualify.",
     "details": [
-      "Accepted: fruit and vegetable scraps, coffee grounds, meat, dairy, soiled paper",
-      "Collection is weekly year-round, on your regular garbage day",
-      "Green Bins are free from city distribution events or by calling 311"
+      "Free of charge: one composter plus one bioseau per household, after a composting training session.",
+      "Training and composter pick-up are booked together through an online registration (webinar format available via Billetweb).",
+      "You choose your composter model at registration; no changes are possible on distribution day.",
+      "Composters must be placed outdoors in a private garden and used within a Versailles Grand Parc commune.",
+      "Around 8,425 households across the agglomeration were equipped with composters as of 1 January 2026."
     ],
     "sources": [
-      { "title": "City of Toronto — Green Bin Overview", "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-green-bin/" }
+      {
+        "title": "Versailles Grand Parc — Le compostage en maison",
+        "url": "https://www.versaillesgrandparc.fr/1694/au-quotidien/en-route-vers-le-zero-dechet/composter-ses-biodechets/le-compostage-en-maison.htm"
+      },
+      {
+        "title": "Versailles Grand Parc — Composter ses biodéchets",
+        "url": "https://www.versaillesgrandparc.fr/1693/au-quotidien/en-route-vers-le-zero-dechet/composter-ses-biodechets.htm"
+      }
     ],
-    "verification": { "status": "verified", "lastChecked": "2026-07-01", "method": "schema+spot+freshness" }
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
   },
   {
-    "id": "toronto-bike-01",
-    "city": "Toronto",
-    "category": "Bike Infrastructure",
-    "title": "Bike Share Toronto — Annual Membership",
-    "summary": "City-run bike share with 7,000+ bikes across 700 stations. Annual membership covers unlimited 30-minute rides.",
+    "id": "le-chesnay-rocquencourt-composting-2",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Composting",
+    "title": "Compost in an apartment with a wormery (lombricomposteur)",
+    "summary": "If you live in a flat or have no garden, the standard free composter is not an option — Versailles Grand Parc points you to vermicomposting instead, with its own guidance page and FAQ.",
     "details": [
-      "Stations concentrated downtown, expanding into Scarborough and Etobicoke",
-      "Annual pass is $99, single rides $3.25 for 30 minutes",
-      "E-bikes available at select stations for an extra per-minute fee"
+      "Garden composters supplied by the agglomeration are explicitly reserved for private individual gardens.",
+      "For flats, Versailles Grand Parc maintains a dedicated 'compostage en appartement' page covering wormery setup.",
+      "A separate FAQ page covers common composting and vermicomposting problems (smells, flies, worm health).",
+      "A third option, 'compostage partagé', covers shared bins set up in residences and co-ownerships."
     ],
     "sources": [
-      { "title": "Bike Share Toronto", "url": "https://bikesharetoronto.com/" }
+      {
+        "title": "Versailles Grand Parc — Le compostage en appartement",
+        "url": "https://www.versaillesgrandparc.fr/1695/au-quotidien/en-route-vers-le-zero-dechet/composter-ses-biodechets/le-compostage-en-appartement.htm"
+      },
+      {
+        "title": "Versailles Grand Parc — FAQ Compostage & Lombricompostage",
+        "url": "https://www.versaillesgrandparc.fr/1697/au-quotidien/en-route-vers-le-zero-dechet/composter-ses-biodechets/faq-compostage-lombricompostage.htm"
+      }
     ],
-    "verification": { "status": "verified", "lastChecked": "2026-07-01", "method": "schema+spot+freshness" }
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-composting-3",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Composting",
+    "title": "Weekly kerbside collection of garden waste (végétaux)",
+    "summary": "Versailles Grand Parc collects grass, leaves, flowers and small branches from your doorstep every week during the growing season. It pauses over winter.",
+    "details": [
+      "Accepted: lawn clippings, leaves, flowers and small branches from garden maintenance.",
+      "Limit per collection: 2 bins plus 3 kraft paper sacks (bought at a garden centre), or 3 bundles. Plastic bags and non-approved bins are refused.",
+      "Winter pause ran from Friday 12 December 2025 to Friday 6 March 2026; weekly collection resumed Monday 9 March 2026.",
+      "Your personalised collection calendar is in the T.R.I. VGP app.",
+      "If you have no green-waste bin, request one via the agglomeration's online bin request form."
+    ],
+    "sources": [
+      {
+        "title": "Versailles Grand Parc — Végétaux et déchets alimentaires",
+        "url": "https://www.versaillesgrandparc.fr/vos-demarches/gestion-des-dechets/trier-jeter-valoriser/dechets-vegetaux-et-dechets-alimentaires"
+      },
+      {
+        "title": "Versailles Grand Parc — Demande de bacs",
+        "url": "https://www.versaillesgrandparc.fr/436/au-quotidien/gestion-des-dechets/trier-jeter-valoriser/tri-selectif-et-consignes/demande-de-bacs.htm"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-composting-4",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Composting",
+    "title": "Pick up free compost and mulch at the intercommunal recycling centres",
+    "summary": "Versailles Grand Parc runs free compost and mulch giveaways at its déchèteries each year — useful if you garden but don't produce enough compost yourself.",
+    "details": [
+      "Distributions of compost and paillage (mulch) are organised annually at the intercommunal déchèteries.",
+      "Dates are announced through the agglomeration newsletter and its social media channels — subscribe to be notified.",
+      "Access to the déchèteries requires a resident access card, requested online.",
+      "The agglomeration also encourages on-site alternatives — composting, shredding, mulching and mulching-mower use — to avoid collection altogether."
+    ],
+    "sources": [
+      {
+        "title": "Versailles Grand Parc — Végétaux et déchets alimentaires",
+        "url": "https://www.versaillesgrandparc.fr/vos-demarches/gestion-des-dechets/trier-jeter-valoriser/dechets-vegetaux-et-dechets-alimentaires"
+      },
+      {
+        "title": "Versailles Grand Parc — Les déchèteries intercommunales",
+        "url": "https://www.versaillesgrandparc.fr/488/au-quotidien/gestion-des-dechets/trier-jeter-valoriser/les-decheteries-intercommunales.htm"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-composting-5",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Composting",
+    "title": "Put your Christmas tree out for the special December–January collection",
+    "summary": "Rather than sending it to landfill, your real Christmas tree is collected separately by Versailles Grand Parc and turned into mulch.",
+    "details": [
+      "A dedicated sapin (Christmas tree) collection runs in December and January, separate from the paused winter green-waste round.",
+      "Trees can also be dropped at the intercommunal déchèteries.",
+      "Collected trees feed the same green-waste valorisation stream as garden waste.",
+      "Exact dates are published each year on the agglomeration's dedicated page."
+    ],
+    "sources": [
+      {
+        "title": "Versailles Grand Parc — Collecte spéciale de décembre et janvier pour les sapins",
+        "url": "https://www.versaillesgrandparc.fr/1171/au-quotidien/gestion-des-dechets/trier-jeter-valoriser/vegetaux/collecte-speciale-de-janvier-pour-les-sapins.htm"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-bike-infrastructure-1",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Bike infrastructure",
+    "title": "Find one of the 500+ on-street bike parking spaces in town",
+    "summary": "The commune has installed more than 500 bike parking spaces on public roads, placed near shops, sports and cultural facilities and residential areas.",
+    "details": [
+      "More than 500 on-street bike parking spaces across Le Chesnay-Rocquencourt.",
+      "Positioned near the town's main attractors — shops, sports grounds, cultural venues — and near where people live.",
+      "Free to use, no registration.",
+      "Questions go to the Service stationnement, 2 bd Exelmans, Le Chesnay — 01 82 08 38 40."
+    ],
+    "sources": [
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Itinéraires cyclables et stationnement vélo",
+        "url": "https://www.lechesnay-rocquencourt.fr/587/cadre-de-vie/se-deplacer/velos-et-trottinettes/pistes-cyclables.htm"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-bike-infrastructure-2",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Bike infrastructure",
+    "title": "Rent a secure bike box space by the year",
+    "summary": "The town runs five locked bike boxes, each holding five bikes, that residents can rent annually — a better option than leaving a bike outside overnight.",
+    "details": [
+      "5 boxes currently in service, each with capacity for 5 bikes (25 secured spaces total).",
+      "Rented by the year to residents; boxes are sited close to a cycle lane.",
+      "Subscription is via a downloadable PDF form (abonnement_box_a_velo.pdf) on the commune website.",
+      "Handled by the Service stationnement, 2 bd Exelmans — 01 82 08 38 40; open Mon/Wed/Thu/Fri 9:15–12:25 and 13:30–16:50, Tue until 18:50, Sat 9:30–12:30."
+    ],
+    "sources": [
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Itinéraires cyclables et stationnement vélo",
+        "url": "https://www.lechesnay-rocquencourt.fr/587/cadre-de-vie/se-deplacer/velos-et-trottinettes/pistes-cyclables.htm"
+      },
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Formulaire d'abonnement box à vélo (PDF)",
+        "url": "https://www.lechesnay-rocquencourt.fr/Statics/Cadre_de_vie/Se_deplacer/abonnement_box_a_velo.pdf"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-bike-infrastructure-3",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Bike infrastructure",
+    "title": "Plan a route with the Versailles Grand Parc cycle network map",
+    "summary": "The agglomeration publishes an interactive dashboard of cycle routes covering Le Chesnay-Rocquencourt and neighbouring communes, linked directly from the commune's cycling page.",
+    "details": [
+      "Interactive ArcGIS dashboard hosted by the agglomeration (cavgp.maps.arcgis.com), showing cycle itineraries across the territory.",
+      "Linked from the commune's official 'Itinéraires cyclables et stationnement vélo' page.",
+      "Free, no account needed, works on mobile.",
+      "Useful for the Le Chesnay-Rocquencourt to Versailles commute, which is largely covered by the network."
+    ],
+    "sources": [
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Itinéraires cyclables et stationnement vélo",
+        "url": "https://www.lechesnay-rocquencourt.fr/587/cadre-de-vie/se-deplacer/velos-et-trottinettes/pistes-cyclables.htm"
+      },
+      {
+        "title": "Versailles Grand Parc — Tableau de bord des itinéraires cyclables",
+        "url": "https://cavgp.maps.arcgis.com/apps/dashboards/62d31c8410e84d6598439692d0101bd4"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-bike-infrastructure-4",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Bike infrastructure",
+    "title": "Use the free self-service bike repair station at the Jardin des Senteurs",
+    "summary": "There is a free, always-open repair and pump station in Le Chesnay-Rocquencourt, one of about twenty installed across the agglomeration by Versailles Grand Parc and the Île-de-France Region.",
+    "details": [
+      "Location in Le Chesnay-Rocquencourt: Jardin des Senteurs.",
+      "Free and in libre accès — no booking, no attendant.",
+      "Equipped with screwdrivers, tyre levers, spanners and a bike pump for small repairs.",
+      "Around twenty such stations exist across Versailles Grand Parc, including at Versailles Chantiers and Rive Droite stations if you're mid-commute."
+    ],
+    "sources": [
+      {
+        "title": "Versailles Grand Parc — L'entretien de mon vélo",
+        "url": "https://www.versaillesgrandparc.fr/au-quotidien/se-deplacer/mobilites-actives-le-velo/lentretien-de-mon-velo"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-bike-infrastructure-5",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Bike infrastructure",
+    "title": "Claim the Île-de-France Mobilités grant when you buy an e-bike",
+    "summary": "Any Île-de-France resident, including in Le Chesnay-Rocquencourt, can claim a purchase grant for an electric, cargo, folding or adapted bike. There is no local top-up — the commune instead issues a certificate confirming it offers no municipal aid.",
+    "details": [
+      "Up to €400 for a standard electric-assist bike (VAE) and up to €600 for an electric cargo bike, capped at 50% of the price.",
+      "No income condition; you must be an adult (or emancipated minor) with your main residence in Île-de-France at purchase and at application.",
+      "New and professionally refurbished bikes qualify; you must keep the bike for 3 years without reselling it. One grant per person every five years.",
+      "Applications only online at mes-demarches.iledefrance-mobilites.fr — no paper files.",
+      "You must first apply for local aid: Le Chesnay-Rocquencourt provides an 'attestation d'absence d'aide publique communale' to satisfy this requirement."
+    ],
+    "sources": [
+      {
+        "title": "Île-de-France Mobilités — Prime à l'achat de vélos",
+        "url": "https://www.iledefrance-mobilites.fr/le-reseau/services-de-mobilite/velo/prime-achat-velo"
+      },
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Attestation d'absence d'aide publique communale",
+        "url": "https://www.lechesnay-rocquencourt.fr/attestation-absence-aide-publique-communale/385/"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-bike-infrastructure-6",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Bike infrastructure",
+    "title": "Try an e-bike for six months with Véligo Location before buying",
+    "summary": "Véligo Location lets you rent an electric-assist bike for six months at a fixed monthly price, with maintenance included — a low-commitment way to test whether an e-bike works for your commute.",
+    "details": [
+      "€40 per month for a six-month rental of an electric-assist bike, per Versailles Grand Parc.",
+      "Maintenance and the guidance mobile app are included in the price.",
+      "Employers must cover 50% of the subscription cost.",
+      "Sign up at iledefrance-mobilites.fr or call 09 69 36 96 30 (Mon–Fri 8:30–19:00, Sat 8:30–18:00)."
+    ],
+    "sources": [
+      {
+        "title": "Versailles Grand Parc — L'entretien de mon vélo (section Véligo Location)",
+        "url": "https://www.versaillesgrandparc.fr/au-quotidien/se-deplacer/mobilites-actives-le-velo/lentretien-de-mon-velo"
+      },
+      {
+        "title": "Île-de-France Mobilités — Véligo Location",
+        "url": "https://www.iledefrance-mobilites.fr/le-reseau/services-de-mobilite/velo/veligo-location"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-solar-rebates-1",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Solar rebates",
+    "title": "Check your roof's solar potential with the Région Île-de-France solar cadastre",
+    "summary": "'Mon potentiel solaire' is a free regional tool that estimates how much solar your specific roof could produce, using aerial imagery — the sensible first step before contacting installers.",
+    "details": [
+      "Free public service run by the Région Île-de-France as part of Île-de-France Smart Services; covers Le Chesnay-Rocquencourt.",
+      "Estimates usable roof area, how many panels fit, and expected annual production.",
+      "Accounts for roof pitch, orientation, and shading from neighbouring buildings and vegetation.",
+      "Also covers car parks over 1,500 m² — relevant for co-ownership and commercial sites in the commune.",
+      "Versailles Grand Parc links residents to the tool from its interactive-maps page."
+    ],
+    "sources": [
+      {
+        "title": "Région Île-de-France — Mon potentiel solaire",
+        "url": "https://www.iledefrance.fr/tous-les-services/mon-potentiel-solaire"
+      },
+      {
+        "title": "Versailles Grand Parc — Démarches en ligne : cartes interactives",
+        "url": "https://www.versaillesgrandparc.fr/vos-demarches/decouvrez-les-cartes-interactives"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-solar-rebates-2",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Solar rebates",
+    "title": "Sell your surplus solar under the current purchase obligation (arrêté S21, since 5 June 2026)",
+    "summary": "If you install rooftop PV, EDF OA is still obliged to buy the electricity you don't use — but the terms changed sharply in June 2026 and the rate is now very low, so self-consumption matters more than export.",
+    "details": [
+      "A new tariff order applies to complete grid-connection requests filed from 5 June 2026.",
+      "For installations ≤ 9 kWc, selling the total output is no longer possible; only surplus sale remains eligible for the purchase obligation.",
+      "The surplus purchase rate is 1.1 c€/kWh excluding VAT, indexed at 2% per year.",
+      "Installation must be roof-, shed- or canopy-mounted and carried out by an RGE-certified professional.",
+      "Practical consequence: size the system around what you actually consume on site, not around export revenue."
+    ],
+    "sources": [
+      {
+        "title": "Photovoltaique.info (HESPUL) — Arrêté tarifaire en vigueur depuis le 5 juin 2026",
+        "url": "https://www.photovoltaique.info/fr/tarifs-dachat-et-autoconsommation/tarifs-dachat/arrete-tarifaire-en-vigueur/"
+      },
+      {
+        "title": "Photovoltaique.info — Tarifs de vente et primes autoconsommation ≤100 kWc",
+        "url": "https://www.photovoltaique.info/fr/tarifs-dachat-et-autoconsommation/tarifs-dachat/arrete-tarifaire-en-vigueur/tarifs-de-vente-et-primes-autoconsommation-100kwc/"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-solar-rebates-3",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Solar rebates",
+    "title": "Get MaPrimeRénov' for a solar water heater (chauffe-eau solaire individuel)",
+    "summary": "Solar thermal is treated very differently from photovoltaic in France: a solar water heater is eligible for MaPrimeRénov', while PV panels are not.",
+    "details": [
+      "MaPrimeRénov' pays a flat-rate €3,000 for a chauffe-eau solaire individuel in mainland France, per the official Mes Aides Réno simulator.",
+      "Roughly €140 in CEE (energy savings certificates) can be stacked on top.",
+      "Photovoltaic panels are not eligible for MaPrimeRénov', CEE, éco-PTZ or 'coup de pouce' schemes — don't confuse the two.",
+      "Work must be carried out by an RGE-certified installer.",
+      "Check your personal entitlement on mesaides.france-renov.gouv.fr before signing a quote."
+    ],
+    "sources": [
+      {
+        "title": "Mes Aides Réno (France Rénov') — Chauffe-eau solaire individuel en Métropole",
+        "url": "https://mesaides.france-renov.gouv.fr/aides/ma-prime-renov/Chauffe-eau%20solaire%20individuel%20en%20M%C3%A9tropole"
+      },
+      {
+        "title": "France Rénov' — Le chauffe-eau solaire",
+        "url": "https://france-renov.gouv.fr/renovation/chauffage/chauffe-eau-solaire"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-solar-rebates-4",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Solar rebates",
+    "title": "Book a free renovation advice appointment with ALEC 78 (Espace Conseil France Rénov')",
+    "summary": "ALEC 78 runs the official France Rénov' advice service for central and southern Yvelines, including Le Chesnay-Rocquencourt. The advice is free, independent, and covers both technical and financial questions.",
+    "details": [
+      "ALEC 78 (Agence Locale de l'Énergie et du Climat) operates the Espace Conseil France Rénov' for the Versailles Grand Parc territory.",
+      "Free, personalised appointments covering technical, financial and legal aspects of a renovation project.",
+      "Scope includes renewable energy, insulation, heating and hot water, plus reduced VAT, CEE and éco-PTZ zero-interest loans.",
+      "Office: 7 bis avenue Paul Delouvrier, 78180 Montigny-le-Bretonneux.",
+      "Versailles Grand Parc and ALEC 78 also run 'cafés rénovation', forums and public conferences across the member communes through the year."
+    ],
+    "sources": [
+      {
+        "title": "ALEC 78 — L'ALEC à Versailles Grand Parc",
+        "url": "https://alec78.org/vgp/"
+      },
+      {
+        "title": "Annuaire Service Public — Espace conseil France Rénov' Versailles",
+        "url": "https://lannuaire.service-public.gouv.fr/ile-de-france/yvelines/69092350-46dd-4985-93e7-dbd381c6f2ce"
+      },
+      {
+        "title": "Versailles Grand Parc — Demande de conseils techniques et financiers",
+        "url": "https://www.versaillesgrandparc.fr/vos-demarches/renover-et-isoler-son-logement/demande-de-conseils-techniques-et-financiers"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-solar-rebates-5",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Solar rebates",
+    "title": "Download the 2026 guide to home renovation financial aid",
+    "summary": "Versailles Grand Parc republishes the ANAH guide listing every financial aid available for home energy work in 2026 — the single reference document to check before budgeting a solar or insulation project.",
+    "details": [
+      "The 2026 edition of the ANAH 'Les aides financières' guide is available and signposted by the agglomeration.",
+      "Covers MaPrimeRénov', CEE, éco-PTZ, reduced VAT and local top-ups in one place.",
+      "Versailles Grand Parc signed a territorial pact with the Yvelines département to channel ANAH aid through its France Rénov' advice space.",
+      "The agglomeration also publishes updates on DPE rule changes taking effect in 2026, which affect what work is worth doing first."
+    ],
+    "sources": [
+      {
+        "title": "Versailles Grand Parc — Guide des aides financières 2026",
+        "url": "https://www.versaillesgrandparc.fr/25-4328/actualites/fiche/renovation-energetique-de-l-habitat-le-guide-des-aides-financieres-2026-est-disponible.htm"
+      },
+      {
+        "title": "ANAH — Les aides financières 2026 (PDF)",
+        "url": "https://www.anah.gouv.fr/sites/default/files/2026-02/Anah-FR-Guide_des_aides_Fev2026_WEB_20260224.pdf"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-solar-rebates-6",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Solar rebates",
+    "title": "File the planning declaration before putting panels on your roof",
+    "summary": "Rooftop solar in Le Chesnay-Rocquencourt normally needs a déclaration préalable filed with the town hall, submitted through the commune's online planning portal.",
+    "details": [
+      "Roof-mounted solar changes the building's external appearance and therefore requires a planning authorisation — usually a déclaration préalable.",
+      "Le Chesnay-Rocquencourt accepts these through its Guichet Numérique des Autorisations d'Urbanisme (GNAU).",
+      "Check the commune's Plan Local d'Urbanisme and architectural charter first — they can constrain panel placement and appearance.",
+      "Parts of the commune may fall within heritage protection perimeters, which trigger an Architecte des Bâtiments de France opinion and longer timelines."
+    ],
+    "sources": [
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Guichet numérique des autorisations d'urbanisme",
+        "url": "https://www.lechesnay-rocquencourt.fr/209/cadre-de-vie/urbanisme/guichet-numerique-des-autorisations-d-urbanisme.htm"
+      },
+      {
+        "title": "Photovoltaique.info — Autorisations d'urbanisme : démarches et délais",
+        "url": "https://www.photovoltaique.info/fr/realiser-une-installation/demarches-administratives/autorisations-durbanisme/demarches-et-delais/"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-ev-charging-1",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "EV charging",
+    "title": "Use the municipal on-street charging network (30 points being rolled out)",
+    "summary": "The town decided to install 30 public charging points on its streets in response to growing demand. The first are already live and open to anyone.",
+    "details": [
+      "30 charging points planned on the public highway across the commune.",
+      "First stations in service at Place de la Redingote and Rue des Érables.",
+      "EasyCharge Services finances and operates the network and pays the commune a fee for use of the public road space.",
+      "Most bays are landscaped, waterproofed and compatible with reduced-mobility access.",
+      "24/7 access; payment by bank card at the terminal."
+    ],
+    "sources": [
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Véhicule électrique, les emplacements sur la commune",
+        "url": "https://www.lechesnay-rocquencourt.fr/223/cadre-de-vie/se-deplacer/vehicules-electriques.htm"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-ev-charging-2",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "EV charging",
+    "title": "Locate charging bays on the commune's interactive map",
+    "summary": "The town publishes a geolocated map of its electric-vehicle charging bays, so you can check what's near you before setting off.",
+    "details": [
+      "Interactive geolocation map linked from the commune's electric-vehicle page.",
+      "Shows the municipal on-street charging bays as they come into service.",
+      "Free to consult, no account required.",
+      "Complements the commune's other public maps (heatwave cool spots, PMR parking, DOTT scooter bays)."
+    ],
+    "sources": [
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Carte interactive, véhicules électriques",
+        "url": "https://lechesnay-rocquencourt.fr/index.php/carteinteractive/page?idpage=223"
+      },
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Véhicule électrique, les emplacements sur la commune",
+        "url": "https://www.lechesnay-rocquencourt.fr/223/cadre-de-vie/se-deplacer/vehicules-electriques.htm"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-ev-charging-3",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "EV charging",
+    "title": "Claim the ADVENIR premium for a charge point in a collective building",
+    "summary": "Much of Le Chesnay-Rocquencourt is flats and co-ownerships, including Parly 2. If you park in a shared garage, the national ADVENIR programme co-funds your individual charge point.",
+    "details": [
+      "Individual charge point in collective residential: 50% of the cost covered, capped at €1,000 excluding VAT per charge point (rates as of 1 April 2026).",
+      "Open to owners, tenants and occupants alike.",
+      "A raised bonus of up to €8,000 applies to works in outdoor car parks, following the April 2026 scale revision.",
+      "Funded through the CEE mechanism with a €520m budget targeting 250,000 charge points by 2027.",
+      "Use the ADVENIR simulator on advenir.mobi and pick a listed installer — the premium is claimed by the installer, not by you directly."
+    ],
+    "sources": [
+      {
+        "title": "ADVENIR — Point de recharge individuel",
+        "url": "https://advenir.mobi/borne-individuelle/"
+      },
+      {
+        "title": "ADVENIR — Montants d'aides par type de prime",
+        "url": "https://advenir.mobi/primes-et-montants-daides/"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-ev-charging-4",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "EV charging",
+    "title": "Use the 'droit à la prise' if your co-ownership resists",
+    "summary": "If you rent or own a parking space in a building, you have a legal right to install a charge point at your own expense — and the syndic cannot refuse without a serious and legitimate reason.",
+    "details": [
+      "The 'droit à la prise' has applied since 1 January 2015 to tenants and good-faith occupants alike.",
+      "You notify the owner or the syndic of your intention to carry out the connection works.",
+      "If the syndicate wants to do the works itself, it must vote the resolution within 6 months of your notice and complete the works within 6 months of that decision — otherwise you may proceed yourself.",
+      "Installation costs fall on the occupant requesting it.",
+      "The network operating agreement must be signed between the operator and the syndicat des copropriétaires, not with you personally."
+    ],
+    "sources": [
+      {
+        "title": "Ministère de la Transition écologique — Développement des recharges pour véhicules électriques",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/developpement-nouveaux-equipements-reseaux-recharges-vehicules-electriques"
+      },
+      {
+        "title": "Ministère de la Transition écologique — Les aides pour l'installation d'une borne électrique dans le résidentiel (PDF)",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/VDEF%2022056_Borne-%C3%A9lectrique-r%C3%A9sidentiel.pdf"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-urban-tree-canopy-1",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Urban tree canopy",
+    "title": "Find green space within a 15-minute walk of your home",
+    "summary": "The commune's 'La nature à portée de pas' page maps how close residents actually are to protected green space — the answer, for most neighbourhoods, is under 15 minutes on foot.",
+    "details": [
+      "27% of the municipal area is classified protected green space.",
+      "The vast majority of neighbourhoods sit less than a 15-minute walk from one of these spaces.",
+      "The Fausses-Reposes forest borders the commune to the west and north; Le Chesnay-Rocquencourt is one of its main entry points.",
+      "The commune counts over 150 hectares of green space overall, plus adjacency to the Versailles-Chèvreloup arboretum."
+    ],
+    "sources": [
+      {
+        "title": "Ville du Chesnay-Rocquencourt — La nature à portée de pas",
+        "url": "https://www.lechesnay-rocquencourt.fr/627/cadre-de-vie/les-espaces-verts/la-nature-a-portee-de-pas.htm"
+      },
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Les espaces verts",
+        "url": "https://www.lechesnay-rocquencourt.fr/260/cadre-de-vie/les-espaces-verts.htm"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-urban-tree-canopy-2",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Urban tree canopy",
+    "title": "Understand how the town manages its 40 hectares of green space",
+    "summary": "The commune's 'plantations durables' policy explains what it does and doesn't do to its trees, shrubs and lawns — worth reading before you complain about a mown-less verge or ask about a street tree.",
+    "details": [
+      "26 municipal gardeners maintain roughly 40 hectares of green space; only tree crown work is contracted out to a specialist firm.",
+      "Herbicides are used only very rarely, replaced by manual hoeing and plant-based mulching, which also cuts watering needs.",
+      "Park paths and public spaces are no longer chemically treated.",
+      "Perennials and ornamental grasses have replaced some lawn areas, removing mowing and reducing irrigation.",
+      "Requests and questions about street trees and green spaces go through the commune's Espaces verts service."
+    ],
+    "sources": [
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Plantations durables",
+        "url": "https://www.lechesnay-rocquencourt.fr/584/cadre-de-vie/les-espaces-verts/plantations-durables.htm"
+      },
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Les espaces verts",
+        "url": "https://www.lechesnay-rocquencourt.fr/260/cadre-de-vie/les-espaces-verts.htm"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-urban-tree-canopy-3",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Urban tree canopy",
+    "title": "Walk the Fausses-Reposes state forest from the edge of town",
+    "summary": "Fausses-Reposes is a large state-owned forest managed by the ONF, straddling the Yvelines and Hauts-de-Seine, with entry points directly from Le Chesnay-Rocquencourt streets.",
+    "details": [
+      "Planned management area of 628 hectares across two departments.",
+      "Managed by the Office National des Forêts, which maintains walking and hiking routes and public reception.",
+      "Access points from the commune include avenue de Louveciennes, rue de la Ferme and rue du Commandant Charcot.",
+      "The current forest management plan (aménagement) approved in 2011 runs to 31 December 2029; its revision opened to public consultation in 2024–2025.",
+      "Check the ONF page for forestry works notices before planning a long walk."
+    ],
+    "sources": [
+      {
+        "title": "ONF — Forêt domaniale de Fausses-Reposes",
+        "url": "https://www.onf.fr/vivre-la-foret/foret-domaniale-pres-de-chez-moi/+/18d4::foret-domaniale-de-fausses-reposes.html"
+      },
+      {
+        "title": "ONF — Aménagement de la forêt domaniale de Fausses-Reposes",
+        "url": "https://www.onf.fr/+a/A000352N"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-urban-tree-canopy-4",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Urban tree canopy",
+    "title": "Visit the Versailles-Chèvreloup arboretum in Rocquencourt",
+    "summary": "A 200-hectare tree collection run by the Muséum national d'Histoire naturelle sits inside the commune at Rocquencourt — one of the largest tree collections in Europe, and free for under-18s.",
+    "details": [
+      "Address: 30 route de Versailles, 78150 Rocquencourt; large free car park on site.",
+      "Full price €8, reduced €6, family 'Tribu' ticket (2 adults + 2 children) €24.",
+      "Free for under-18s and free for everyone on the first Sunday of each month.",
+      "Open year-round except 1 May and 25 December–1 January. 10:00–18:00 from 1 March to 31 October (last entry 17:30); 10:00–17:00 from 1 November to end of February (last entry 16:30)."
+    ],
+    "sources": [
+      {
+        "title": "Arboretum de Versailles-Chèvreloup — Tarifs",
+        "url": "https://www.arboretumdeversailleschevreloup.fr/fr/tarifs-2442"
+      },
+      {
+        "title": "Arboretum de Versailles-Chèvreloup — Horaires",
+        "url": "https://www.arboretumdeversailleschevreloup.fr/fr/preparer-visite/horaires-2441"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "le-chesnay-rocquencourt-urban-tree-canopy-5",
+    "city": "Le Chesnay-Rocquencourt",
+    "category": "Urban tree canopy",
+    "title": "Use the town's shaded and cool places during a heatwave",
+    "summary": "The commune publishes a list of shaded parks, forest edges and air-conditioned buildings to head for when temperatures spike — plus a misting shelter at Parc Nouvelle-France.",
+    "details": [
+      "Shaded outdoor spots: Parc du Bel Air (156 rue de Versailles), Parc Nouvelle-France (rue Pottier / av. du Dr Schweitzer), Parc Aubert (rue Jean-Louis Forain), Square des P'tits Rocs, Square de la Plaine Caruel de Saint-Martin, the Fausses-Reposes forest edges and the Parc forestier de Rocquencourt (rue de la Sabretache).",
+      "The 'îlot fraîcheur' misting shelter at Parc Nouvelle-France is open free of charge from 10:00 to 22:00.",
+      "Air-conditioned indoor options include the municipal swimming pool, the Victor-Hugo library and the Westfield Parly 2 shopping centre.",
+      "Public drinking fountains: Parc Nouvelle-France, Parc de la Porte Saint-Antoine, Jardin des Senteurs, Plaine forestière de la Sabretache, Parc Aubert, Square des P'tits Rocs and the skate park.",
+      "The commune also runs a 'lieux de fraîcheur' map and a vulnerable-persons register you can sign up to."
+    ],
+    "sources": [
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Canicule : les mesures mises en place par la Ville",
+        "url": "https://www.lechesnay-rocquencourt.fr/13-665/actualites/fiche/canicule-la-ville-mobilisee-pour-proteger-les-habitants-et-adapter-ses-services.htm"
+      },
+      {
+        "title": "Ville du Chesnay-Rocquencourt — Canicule : lieux de fraîcheur (cartographie)",
+        "url": "https://www.lechesnay-rocquencourt.fr/795/cartographie/canicule-lieux-de-fraicheur.htm"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-29",
+      "method": "schema+spot+freshness"
+    }
   }
 ]

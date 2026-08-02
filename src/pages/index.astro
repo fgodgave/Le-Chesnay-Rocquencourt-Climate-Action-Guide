@@ -2,36 +2,126 @@
 import Base from "../layouts/Base.astro";
 import data from "../data/verified.json";
 
-// Group entries by category
-const categories = [...new Set(data.map((d: any) => d.category))];
 const city = data[0]?.city ?? "Your City";
+const categories = [...new Set(data.map((item: any) => item.category))];
+const grouped = categories.map((category) => ({
+  category,
+  entries: data.filter((item: any) => item.category === category),
+}));
 ---
 
 <Base title={`${city} Climate Action Guide`}>
-  <main class="max-w-3xl mx-auto px-6 py-12">
+  <main class="max-w-6xl mx-auto px-6 py-14">
     <header class="mb-12">
-      <h1 class="text-4xl font-bold tracking-tight mb-3">{city} Climate Action Guide</h1>
-      <p class="text-lg text-stone-600">
-        Practical local actions you can take today — verified and sourced.
+      <p class="text-sm uppercase tracking-[0.28em] text-amber-700/80 mb-2">{city}</p>
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-3 text-amber-900">Climate action guide</h1>
+      <p class="text-lg leading-8 text-stone-600 max-w-3xl">
+        A practical guide to the best locally verified green actions in your city, grouped by category and sourced for easy follow-up.
       </p>
     </header>
 
-    <!-- Replace this starter content with your own design -->
-    {categories.map((cat) => (
-      <section class="mb-10">
-        <h2 class="text-sm font-mono uppercase tracking-widest text-stone-500 mb-4">{cat}</h2>
-        {data.filter((d: any) => d.category === cat).map((entry: any) => (
-          <article class="border border-stone-200 bg-white p-5 mb-3">
-            <h3 class="font-semibold text-lg">{entry.title}</h3>
-            <p class="text-stone-600 mt-1">{entry.summary}</p>
-            {entry.sources?.length > 0 && (
-              <p class="text-sm text-stone-400 mt-2">
-                Source: <a href={entry.sources[0].url} target="_blank" class="underline">{entry.sources[0].title}</a>
-              </p>
-            )}
-          </article>
-        ))}
-      </section>
-    ))}
+    <section class="mb-12 rounded-3xl border border-stone-200 bg-stone-50 p-5 shadow-sm">
+      <div class="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+        <span class="text-sm font-semibold text-stone-700">Filter by category</span>
+        <div class="flex flex-wrap gap-3">
+          <button type="button" data-filter-button data-category="all" class="px-4 py-2 rounded-full border border-amber-200 bg-amber-900 text-white shadow transition hover:bg-amber-800">All</button>
+          {categories.map((category) => (
+            <button
+              type="button"
+              data-filter-button
+              data-category={category}
+              class="px-4 py-2 rounded-full border border-amber-200 bg-white text-stone-700 shadow-sm transition hover:border-amber-300 hover:bg-amber-50"
+            >
+              {category}
+            </button>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <div id="guide-content">
+      {grouped.map((group) => (
+        <section class="mb-14" data-category-section={group.category}>
+          <h2 class="text-2xl font-semibold text-stone-900 mb-6 border-b border-amber-100 pb-3">{group.category}</h2>
+          <div class="grid gap-6 lg:grid-cols-2">
+            {group.entries.map((entry: any) => (
+              <article class="rounded-[2rem] border border-amber-100 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:shadow-lg" data-entry-category={entry.category}>
+                <div class="flex flex-col gap-5">
+                  <div>
+                    <h3 class="text-xl font-semibold text-stone-900">{entry.title}</h3>
+                    <p class="mt-3 text-stone-600 leading-7">{entry.summary}</p>
+                  </div>
+
+                  <div>
+                    <h4 class="text-sm font-semibold uppercase tracking-[0.2em] text-amber-700 mb-3">Details</h4>
+                    <ul class="list-disc list-inside space-y-2 text-stone-700"> 
+                      {entry.details.map((detail: string) => (
+                        <li>{detail}</li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {entry.sources?.length > 0 && (
+                    <div class="pt-4 border-t border-amber-100">
+                      <h4 class="text-sm font-semibold uppercase tracking-[0.2em] text-stone-500 mb-3">Sources</h4>
+                      <div class="flex flex-wrap gap-3">
+                        {entry.sources.map((source: any) => (
+                          <a
+                            href={source.url}
+                            target="_blank"
+                            rel="noreferrer noopener"
+                            class="text-sm text-stone-500 underline decoration-amber-200 underline-offset-2 transition hover:text-amber-700"
+                          >
+                            {source.title}
+                          </a>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
   </main>
+
+  <script type="module">
+    const buttons = document.querySelectorAll('[data-filter-button]');
+    const sections = document.querySelectorAll('[data-category-section]');
+    let selectedCategory = 'all';
+
+    const setActiveButton = (category) => {
+      buttons.forEach((button) => {
+        const buttonCategory = button.dataset.category;
+        const isActive = buttonCategory === category;
+        button.classList.toggle('bg-amber-900', isActive);
+        button.classList.toggle('text-white', isActive);
+        button.classList.toggle('border-amber-200', !isActive);
+        button.classList.toggle('shadow-sm', !isActive);
+        button.classList.toggle('shadow', isActive);
+        button.classList.toggle('bg-white', !isActive);
+        button.classList.toggle('text-stone-700', !isActive);
+      });
+    };
+
+    const updateSections = () => {
+      sections.forEach((section) => {
+        const sectionCategory = section.dataset.categorySection;
+        section.hidden = selectedCategory !== 'all' && sectionCategory !== selectedCategory;
+      });
+    };
+
+    buttons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const category = button.dataset.category;
+        selectedCategory = selectedCategory === category || category === 'all' ? 'all' : category;
+        setActiveButton(selectedCategory);
+        updateSections();
+      });
+    });
+
+    setActiveButton('all');
+  </script>
 </Base>
